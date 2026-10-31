@@ -12,6 +12,13 @@ be dropped.  During v0 there is no commitment to API stability of the `adif`,
 program I would appreciate hearing about it so the API can be evolved with your
 input.
 
+## Unreleased
+
+### Changed
+
+* Don’t show `{[] 0 0}` in errors about empty input.
+
+
 ## [0.1.23] - 2026-10-12
 
 Updated to [ADIF 3.1.8 specification](https://adif.org.uk/318/ADIF_318.htm)

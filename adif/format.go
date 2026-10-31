@@ -78,7 +78,7 @@ func GuessFormatFromContent(r *bufio.Reader) (Format, error) {
 	}
 	start := bytes.TrimLeftFunc(buf.Bytes(), unicode.IsSpace)
 	if len(start) == 0 {
-		return Format(""), fmt.Errorf("could not determine data format, input is empty: %v", buf)
+		return Format(""), fmt.Errorf("could not determine data format, input is empty")
 	}
 	if bytes.HasPrefix(start, []byte("<?xml")) || bytes.HasPrefix(start, []byte("<ADX>")) {
 		return FormatADX, nil
