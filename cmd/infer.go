@@ -19,6 +19,7 @@ import (
 	"errors"
 	"fmt"
 	"math"
+	"os"
 	"regexp"
 	"strconv"
 	"strings"
@@ -558,7 +559,7 @@ func inferGridsquare(cctx *InferContext, r *adif.Record, name string) bool {
 	}
 	lat, lon, err := parseADIFCoordinates(latf, lonf)
 	if err != nil {
-		fmt.Println(err)
+		fmt.Fprintf(os.Stderr, "%v", err) // TODO plumb Context and use ctx.Warn
 		return false
 	}
 	// Maidenhead locator uses positive values from south pole and antiprime meridian

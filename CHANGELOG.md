@@ -17,6 +17,7 @@ input.
 ### Changed
 
 * Don’t show `{[] 0 0}` in errors about empty input.
+* If `infer` can’t parse a latitude or longitude, print an error message.
 
 
 ## [0.1.23] - 2026-10-12
